@@ -73,7 +73,7 @@ const cartProducts = await cartPage.getCartProducts();
 expect(cartProducts).toEqual(specifcProductDetailsCheck);
 })
 
-test.only("Validate Remove product functionality",async({page})=>
+test("Validate Remove product functionality",async({page})=>
 {
   await productPage.addAllProductsToTheCart();
   await productPage.clickOnCartLink();
