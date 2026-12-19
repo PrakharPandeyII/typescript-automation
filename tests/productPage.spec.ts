@@ -63,7 +63,7 @@ test("Validate About Page and navigate back", async ({page})=>
         expect(names).toEqual(sorted);
       })
 
-    test.only("Filter by Price Low to High",async()=>
+    test("Filter by Price Low to High",async()=>
       {
          await productPage.filterByPriceLowtoHigh();
          const prices = await productPage.getProductPrices();
@@ -71,7 +71,7 @@ test("Validate About Page and navigate back", async ({page})=>
          expect(prices).toEqual(sorted);
       })
 
-    test.only("Filter by Price High to Low",async()=>
+    test("Filter by Price High to Low",async()=>
       {
         await productPage.filterByPriceHightoLow();
         const prices = await productPage.getProductPrices();
